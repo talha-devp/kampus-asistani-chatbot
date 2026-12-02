@@ -1,0 +1,11 @@
+# API anahtarları – asla yüklenmez
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Hocanın orijinal dosyasının kopyası (data/ klasöründe zaten var)
+/harry_potter_data_02.xlsx

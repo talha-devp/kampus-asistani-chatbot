@@ -1,0 +1,11 @@
+faiss-cpu
+sentence-transformers
+torch
+pandas
+openpyxl
+numpy
+streamlit
+python-dotenv
+google-genai
+groq
+anthropic
