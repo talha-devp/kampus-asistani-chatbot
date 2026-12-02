@@ -8,6 +8,11 @@ Harry Potter verisi de arayüzden seçilerek aynı botla kullanılabilir.
 
 ![Arayüz: hazır cevap, LLM cevabı ve takip sorusu](docs/arayuz_sohbet.png)
 
+## Rapor ve Sunum
+
+- 📄 [Proje Raporu (PDF)](docs/Kamp%C3%BCs%20Asistan%C4%B1%20%E2%80%93%20RAG%20Tabanl%C4%B1%20Sohbet%20Botu%20%28Proje%20Raporu%29.pdf)
+- 📊 [Proje Sunumu (PPTX)](docs/Kamp%C3%BCs%20Asistan%C4%B1%20-%20Proje%20Sunumu.pptx)
+
 ## Akış
 
 1. Soru, **1. FAISS indeksinde** (yalnızca veri setindeki sorular + sohbet soruları) aranır.
@@ -63,4 +68,4 @@ python esik_analizi.py        # eşik değeri analizi (LLM'siz)
 | `esik_analizi.py` | Eşik değerinin seçimi için test |
 | `test_bot.py` | Uçtan uca akış testi |
 | `data/` | `kampus_verisi.xlsx` ve hocanın `harry_potter_data_02.xlsx` dosyası |
-| `docs/` | Arayüz ekran görüntüleri |
+| `docs/` | Proje raporu (PDF), sunum (PPTX) ve arayüz ekran görüntüleri |
